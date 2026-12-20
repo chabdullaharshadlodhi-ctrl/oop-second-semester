@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "TctTr9ogpCo=",
+  "success": true,
+  "projectFilePath": "D:\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\spaceshootergame.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mahma\\.nuget\\packages\\ezinput\\1.3.2\\ezinput.1.3.2.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Folder\\spaceshootergame\\spaceshootergame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9B4AAB7-E4F4-288A-252D-B9F9B77E5D39}|spaceshootergame\\spaceshootergame.csproj|d:\\folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\frmstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9B4AAB7-E4F4-288A-252D-B9F9B77E5D39}|spaceshootergame\\spaceshootergame.csproj|solutionrelative:spaceshootergame\\frmstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9B4AAB7-E4F4-288A-252D-B9F9B77E5D39}|spaceshootergame\\spaceshootergame.csproj|d:\\folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9B4AAB7-E4F4-288A-252D-B9F9B77E5D39}|spaceshootergame\\spaceshootergame.csproj|solutionrelative:spaceshootergame\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9B4AAB7-E4F4-288A-252D-B9F9B77E5D39}|spaceshootergame\\spaceshootergame.csproj|D:\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B9B4AAB7-E4F4-288A-252D-B9F9B77E5D39}|spaceshootergame\\spaceshootergame.csproj|solutionrelative:spaceshootergame\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9B4AAB7-E4F4-288A-252D-B9F9B77E5D39}|spaceshootergame\\spaceshootergame.csproj|d:\\folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9B4AAB7-E4F4-288A-252D-B9F9B77E5D39}|spaceshootergame\\spaceshootergame.csproj|solutionrelative:spaceshootergame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9B4AAB7-E4F4-288A-252D-B9F9B77E5D39}|spaceshootergame\\spaceshootergame.csproj|D:\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\frmstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B9B4AAB7-E4F4-288A-252D-B9F9B77E5D39}|spaceshootergame\\spaceshootergame.csproj|solutionrelative:spaceshootergame\\frmstart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{477EE602-14AA-409E-A85A-62025B2D99A2}|spaceshootergame\\spaceshootergame.csproj|D:\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{477EE602-14AA-409E-A85A-62025B2D99A2}|spaceshootergame\\spaceshootergame.csproj|solutionrelative:spaceshootergame\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9B4AAB7-E4F4-288A-252D-B9F9B77E5D39}|spaceshootergame\\spaceshootergame.csproj|d:\\folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{B9B4AAB7-E4F4-288A-252D-B9F9B77E5D39}|spaceshootergame\\spaceshootergame.csproj|solutionrelative:spaceshootergame\\properties\\resources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmStart.cs",
+              "DocumentMoniker": "D:\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\frmStart.cs",
+              "RelativeDocumentMoniker": "spaceshootergame\\frmStart.cs",
+              "ToolTip": "D:\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\frmStart.cs",
+              "RelativeToolTip": "spaceshootergame\\frmStart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T22:19:42.612Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Form1.cs",
+              "RelativeDocumentMoniker": "spaceshootergame\\Form1.cs",
+              "ToolTip": "D:\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Form1.cs [Design]",
+              "RelativeToolTip": "spaceshootergame\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T21:46:26.272Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Program.cs",
+              "RelativeDocumentMoniker": "spaceshootergame\\Program.cs",
+              "ToolTip": "D:\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Program.cs",
+              "RelativeToolTip": "spaceshootergame\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T22:50:09.142Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmStart.cs [Design]",
+              "DocumentMoniker": "D:\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\frmStart.cs",
+              "RelativeDocumentMoniker": "spaceshootergame\\frmStart.cs",
+              "ToolTip": "D:\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\frmStart.cs [Design]",
+              "RelativeToolTip": "spaceshootergame\\frmStart.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T22:58:14.962Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Form1.cs",
+              "RelativeDocumentMoniker": "spaceshootergame\\Form1.cs",
+              "ToolTip": "D:\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Form1.cs",
+              "RelativeToolTip": "spaceshootergame\\Form1.cs",
+              "ViewState": "AgIAANUAAAAAAAAAAAA6wAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T21:12:38.647Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "D:\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "spaceshootergame\\Properties\\Resources.resx",
+              "ToolTip": "D:\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Properties\\Resources.resx",
+              "RelativeToolTip": "spaceshootergame\\Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-12-19T21:58:41.729Z",
+              "OwnerCaption": "Resources.resx"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Folder\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Form1.cs",
+              "RelativeDocumentMoniker": "spaceshootergame\\Form1.cs",
+              "ToolTip": "D:\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\spaceshootergame\\spaceshootergame\\spaceshootergame\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T21:12:12.194Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
